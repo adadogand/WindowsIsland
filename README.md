@@ -8,7 +8,7 @@
 
 [**Download for Windows 11 · x64**](https://github.com/adadogand/WindowsIsland/releases/download/v1.5.0/WindowsIsland-Setup.exe) &nbsp; · &nbsp; [Release notes](https://github.com/adadogand/WindowsIsland/releases/tag/v1.5.0) &nbsp; · &nbsp; [Report a bug](https://github.com/adadogand/WindowsIsland/issues/new)
 
-<sub>v1.5.0 · Public beta · Unsigned installer</sub>
+<sub>v1.6.0 · Public beta · Unsigned installer</sub>
 
 </div>
 
